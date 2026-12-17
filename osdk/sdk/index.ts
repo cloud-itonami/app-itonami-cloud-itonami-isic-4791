@@ -1,23 +1,16 @@
-export {
-  initiateFulfillment,
-  issueSupplyOrder,
-  placeRetailOrder,
-  processReturnShipment,
-  raiseFraudConcern,
-  registerVendor,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  FraudConcernFlag,
-  InventorySupplyOrder,
-  RegisteredVendor,
-  RetailOrder,
-  ReturnShipment,
-  WarehouseFulfillment,
+  RepositoryAnchor,
+  Isic4791ConceptNode,
+  Isic4791CrosswalkEdge,
+  Isic4791Receipt,
+  Isic4791SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
